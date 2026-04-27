@@ -95,7 +95,7 @@
                                                     <img src="newprocedures-17.png">
                                                 </a>
 
-                                                <a href="#" onclick="openProcedureSlide2('procedures')" style="margin-left:auto" class="card-box">
+                                                <a href="#" onclick="openPage('procedures')" style="margin-left:auto" class="card-box">
                                                     <img src="newprocedures-18.png">
                                                 </a>
                                             </div> 
@@ -331,13 +331,6 @@
                 } else {
                     document.getElementById('legalsite').style.display = 'block';
                 }
-            }
-
-            function openProcedureSlide2() {
-                openPage('procedures');
-                document.getElementById('slide1').style.display = 'none';
-                document.getElementById('slide2').style.display = 'flex';
-                currentSlide = 2;
             }
 
             function showIllegalProcedures() {
