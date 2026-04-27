@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 565 810">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke-width: 3px;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        fill: none;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-1, .cls-2, .cls-4 {
+        stroke: #16f6f2;
+      }
+
+      .cls-5 {
+        font-size: 56.36px;
+        letter-spacing: -.01em;
+      }
+
+      .cls-5, .cls-6 {
+        font-family: CourierNewPS-BoldMT, 'Courier New';
+        font-weight: 700;
+      }
+
+      .cls-5, .cls-6, .cls-7, .cls-8 {
+        fill: #16f6f2;
+      }
+
+      .cls-2 {
+        stroke-width: 2px;
+      }
+
+      .cls-6, .cls-8 {
+        font-size: 33.81px;
+        letter-spacing: -.01em;
+      }
+
+      .cls-3 {
+        stroke: #16f624;
+        stroke-width: 12px;
+      }
+
+      .cls-7 {
+        font-size: 30px;
+        letter-spacing: -.01em;
+      }
+
+      .cls-7, .cls-8 {
+        font-family: CourierNewPSMT, 'Courier New';
+      }
+    </style>
+  </defs>
+  <image width="500" height="500" transform="translate(35.48 79.05) scale(.51 .49)" xlink:href="ai id pic.png"/>
+  <polygon class="cls-1" points="544.19 60.07 544.19 750.74 543.31 750.74 499.54 808.89 78.37 808.89 35.48 751.92 35.48 58.9 78.37 1.93 499.54 1.93 543.31 60.07 544.19 60.07"/>
+  <polyline class="cls-1" points="543.31 60.07 289.84 60.07 35.48 60.07"/>
+  <line class="cls-1" x1="35.48" y1="58.9" x2="34.6" y2="60.07"/>
+  <line class="cls-1" x1="543.31" y1="750.74" x2="35.48" y2="750.74"/>
+  <line class="cls-1" x1="35.48" y1="751.92" x2="34.6" y2="750.74"/>
+  <text class="cls-5" transform="translate(193.17 38.49) scale(.58)"><tspan x="0" y="0">PATIENT ID</tspan></text>
+  <line class="cls-1" x1="35.48" y1="325.96" x2="544.19" y2="325.96"/>
+  <line class="cls-1" x1="35.48" y1="692.34" x2="544.19" y2="692.34"/>
+  <text class="cls-6" transform="translate(315.58 129.63) scale(.58)"><tspan x="0" y="0">Name:</tspan><tspan x="0" y="69.6">Age:</tspan><tspan x="0" y="139.2">Department:</tspan></text>
+  <line class="cls-1" x1="289.84" y1="60.07" x2="289.84" y2="325.96"/>
+  <circle class="cls-1" cx="289.84" cy="434.12" r="82.96"/>
+  <circle class="cls-1" cx="289.84" cy="434.12" r="69.49"/>
+  <g>
+    <line class="cls-3" x1="246.13" y1="439.09" x2="282.74" y2="468.01"/>
+    <line class="cls-3" x1="333.54" y1="399.61" x2="273.79" y2="468.64"/>
+  </g>
+  <text class="cls-6" transform="translate(197.12 548.78) scale(.58)"><tspan x="0" y="0">Status: APPROVED</tspan></text>
+  <text class="cls-6" transform="translate(40.87 571.93) scale(.58)"><tspan x="0" y="0">Procedure: Wet Surface Adhesion &amp; Traversal</tspan></text>
+  <text class="cls-6" transform="translate(52.44 620.68) scale(.58)"><tspan x="0" y="0">Congratulations on taking a step towards </tspan><tspan x="228.3" y="69.6">saving more lives.</tspan></text>
+  <text class="cls-6" transform="translate(133.67 772.65) scale(.58)"><tspan x="0" y="0">Vital Check: April 28, 2026</tspan></text>
+  <text class="cls-6" transform="translate(133.25 795.99) scale(.58)"><tspan x="0" y="0">Operation Date: May 2, 2026</tspan></text>
+  <text class="cls-6" transform="translate(398.9 725.76) scale(.58)"><tspan x="0" y="0">0028601-065</tspan></text>
+  <line class="cls-2" x1="53.06" y1="705.74" x2="53.06" y2="737.35"/>
+  <line class="cls-4" x1="58.46" y1="705.74" x2="58.46" y2="737.35"/>
+  <line class="cls-4" x1="63.86" y1="705.74" x2="63.86" y2="737.35"/>
+  <line class="cls-2" x1="69.27" y1="705.74" x2="69.27" y2="737.35"/>
+  <line class="cls-4" x1="74.67" y1="705.74" x2="74.67" y2="737.35"/>
+  <line class="cls-4" x1="80.08" y1="705.74" x2="80.08" y2="737.35"/>
+  <line class="cls-2" x1="85.48" y1="705.74" x2="85.48" y2="737.35"/>
+  <line class="cls-4" x1="90.88" y1="705.74" x2="90.88" y2="737.35"/>
+  <line class="cls-4" x1="96.29" y1="705.74" x2="96.29" y2="737.35"/>
+  <line class="cls-2" x1="101.69" y1="705.74" x2="101.69" y2="737.35"/>
+  <line class="cls-4" x1="107.09" y1="705.74" x2="107.09" y2="737.35"/>
+  <line class="cls-4" x1="112.5" y1="705.74" x2="112.5" y2="737.35"/>
+  <line class="cls-2" x1="117.9" y1="705.74" x2="117.9" y2="737.35"/>
+  <line class="cls-4" x1="123.31" y1="705.74" x2="123.31" y2="737.35"/>
+  <line class="cls-4" x1="128.71" y1="705.74" x2="128.71" y2="737.35"/>
+  <line class="cls-2" x1="134.11" y1="705.74" x2="134.11" y2="737.35"/>
+  <line class="cls-4" x1="139.52" y1="705.74" x2="139.52" y2="737.35"/>
+  <line class="cls-4" x1="144.92" y1="705.74" x2="144.92" y2="737.35"/>
+  <line class="cls-2" x1="150.32" y1="705.74" x2="150.32" y2="737.35"/>
+  <line class="cls-4" x1="155.73" y1="705.74" x2="155.73" y2="737.35"/>
+  <line class="cls-4" x1="161.13" y1="705.74" x2="161.13" y2="737.35"/>
+  <line class="cls-2" x1="166.54" y1="705.74" x2="166.54" y2="737.35"/>
+  <line class="cls-4" x1="171.94" y1="705.74" x2="171.94" y2="737.35"/>
+  <line class="cls-4" x1="177.34" y1="705.74" x2="177.34" y2="737.35"/>
+  <line class="cls-2" x1="182.75" y1="705.74" x2="182.75" y2="737.35"/>
+  <line class="cls-4" x1="188.15" y1="705.74" x2="188.15" y2="737.35"/>
+  <line class="cls-4" x1="193.55" y1="705.74" x2="193.55" y2="737.35"/>
+  <line class="cls-2" x1="198.96" y1="705.74" x2="198.96" y2="737.35"/>
+  <line class="cls-4" x1="204.36" y1="705.74" x2="204.36" y2="737.35"/>
+  <line class="cls-4" x1="209.77" y1="705.74" x2="209.77" y2="737.35"/>
+  <line class="cls-2" x1="215.17" y1="705.74" x2="215.17" y2="737.35"/>
+  <line class="cls-4" x1="220.57" y1="705.74" x2="220.57" y2="737.35"/>
+  <line class="cls-4" x1="225.98" y1="705.74" x2="225.98" y2="737.35"/>
+  <line class="cls-2" x1="231.38" y1="705.74" x2="231.38" y2="737.35"/>
+  <line class="cls-4" x1="236.79" y1="705.74" x2="236.79" y2="737.35"/>
+  <line class="cls-4" x1="242.19" y1="705.74" x2="242.19" y2="737.35"/>
+  <line class="cls-2" x1="247.59" y1="705.74" x2="247.59" y2="737.35"/>
+  <line class="cls-4" x1="253" y1="705.74" x2="253" y2="737.35"/>
+  <line class="cls-4" x1="258.4" y1="705.74" x2="258.4" y2="737.35"/>
+  <line class="cls-2" x1="263.8" y1="705.74" x2="263.8" y2="737.35"/>
+  <line class="cls-4" x1="269.21" y1="705.74" x2="269.21" y2="737.35"/>
+  <line class="cls-4" x1="274.61" y1="705.74" x2="274.61" y2="737.35"/>
+  <line class="cls-4" x1="280.02" y1="705.74" x2="280.02" y2="737.35"/>
+  <line class="cls-4" x1="285.42" y1="705.74" x2="285.42" y2="737.35"/>
+  <line class="cls-2" x1="290.82" y1="705.74" x2="290.82" y2="737.35"/>
+  <line class="cls-4" x1="296.23" y1="705.74" x2="296.23" y2="737.35"/>
+  <line class="cls-4" x1="301.63" y1="705.74" x2="301.63" y2="737.35"/>
+  <line class="cls-2" x1="307.03" y1="705.74" x2="307.03" y2="737.35"/>
+  <line class="cls-4" x1="312.44" y1="705.74" x2="312.44" y2="737.35"/>
+  <line class="cls-4" x1="317.84" y1="705.74" x2="317.84" y2="737.35"/>
+  <line class="cls-2" x1="323.25" y1="705.74" x2="323.25" y2="737.35"/>
+  <line class="cls-4" x1="328.65" y1="705.74" x2="328.65" y2="737.35"/>
+  <line class="cls-4" x1="334.05" y1="705.74" x2="334.05" y2="737.35"/>
+  <line class="cls-2" x1="339.46" y1="705.74" x2="339.46" y2="737.35"/>
+  <line class="cls-4" x1="344.86" y1="705.74" x2="344.86" y2="737.35"/>
+  <line class="cls-4" x1="350.26" y1="705.74" x2="350.26" y2="737.35"/>
+  <line class="cls-2" x1="355.67" y1="705.74" x2="355.67" y2="737.35"/>
+  <line class="cls-4" x1="361.07" y1="705.74" x2="361.07" y2="737.35"/>
+  <line class="cls-4" x1="366.48" y1="705.74" x2="366.48" y2="737.35"/>
+  <line class="cls-2" x1="371.88" y1="705.74" x2="371.88" y2="737.35"/>
+  <line class="cls-4" x1="377.28" y1="705.74" x2="377.28" y2="737.35"/>
+  <line class="cls-4" x1="382.69" y1="705.74" x2="382.69" y2="737.35"/>
+  <text class="cls-8" transform="translate(388.05 130.22) scale(.58)"><tspan x="0" y="0">John Smith</tspan><tspan x="0" y="69.6">28</tspan></text>
+  <text class="cls-7" transform="translate(315.74 238.5) scale(.58)"><tspan x="0" y="0">Search &amp; Rescue</tspan></text>
+</svg>

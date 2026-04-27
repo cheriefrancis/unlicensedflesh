@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 530 500">
+  <defs>
+    <style>
+      .cls-1 {
+        font-size: 22px;
+        letter-spacing: -.01em;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        fill: #16f6f2;
+      }
+
+      .cls-1, .cls-4, .cls-5 {
+        font-family: CourierNewPS-BoldMT, 'Courier New';
+        font-weight: 700;
+      }
+
+      .cls-2, .cls-3 {
+        font-size: 19px;
+        letter-spacing: -.01em;
+      }
+
+      .cls-6 {
+        fill: none;
+        stroke: #16f6f2;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+
+      .cls-7, .cls-3 {
+        font-family: CourierNewPSMT, 'Courier New';
+      }
+
+      .cls-4 {
+        filter: url(#drop-shadow-4);
+        font-size: 40px;
+        letter-spacing: -.01em;
+      }
+    </style>
+    <filter id="drop-shadow-4" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur" stdDeviation="5"/>
+      <feFlood flood-color="#fff" flood-opacity="1"/>
+      <feComposite in2="blur" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g>
+    <line class="cls-6" x1="1.51" y1="23.38" x2="1.51" y2="249.99"/>
+    <line class="cls-6" x1="27.27" y1="1.6" x2="265" y2="1.6"/>
+    <line class="cls-6" x1="1" y1="24.54" x2="28.26" y2="1.24"/>
+  </g>
+  <line class="cls-6" x1="1.51" y1="79.5" x2="528.49" y2="79.5"/>
+  <text class="cls-4" transform="translate(237.47 52.32) scale(.58)"><tspan x="0" y="0">FAQs</tspan></text>
+  <g>
+    <line class="cls-6" x1="1.51" y1="476.61" x2="1.51" y2="250"/>
+    <line class="cls-6" x1="27.27" y1="498.39" x2="265" y2="498.39"/>
+    <line class="cls-6" x1="1" y1="475.45" x2="28.26" y2="498.75"/>
+  </g>
+  <g>
+    <line class="cls-6" x1="528.49" y1="23.38" x2="528.49" y2="250"/>
+    <line class="cls-6" x1="502.73" y1="1.61" x2="265" y2="1.61"/>
+    <line class="cls-6" x1="529" y1="24.54" x2="501.74" y2="1.25"/>
+  </g>
+  <g>
+    <line class="cls-6" x1="528.49" y1="476.62" x2="528.49" y2="250"/>
+    <line class="cls-6" x1="502.73" y1="498.39" x2="265" y2="498.39"/>
+    <line class="cls-6" x1="529" y1="475.46" x2="501.74" y2="498.75"/>
+  </g>
+  <line class="cls-6" x1="1.51" y1="136.68" x2="528.49" y2="136.68"/>
+  <text class="cls-1" transform="translate(14.82 95.31) scale(.58)"><tspan x="0" y="0">Who are the procedures for? </tspan></text>
+  <text class="cls-3" transform="translate(14.4 108.1) scale(.58)"><tspan x="0" y="0">Procedures are only for civil servants in the search &amp; rescue and defence </tspan><tspan x="0" y="39.11">sectors. </tspan></text>
+  <text class="cls-1" transform="translate(14.4 152.7) scale(.58)"><tspan x="0" y="0">Can the procedure be reversed? </tspan></text>
+  <text class="cls-3" transform="translate(14.4 164.84) scale(.58)"><tspan x="0" y="0">Yes, at an out-of-pocket cost starting at £62,000. </tspan></text>
+  <line class="cls-6" x1="1.51" y1="189" x2="528.49" y2="189"/>
+  <text class="cls-1" transform="translate(14.4 205.01) scale(.58)"><tspan x="0" y="0">What if I want a procedure but don’t have approval?</tspan></text>
+  <text class="cls-3" transform="translate(14.4 217.15) scale(.58)"><tspan x="0" y="0">All procedures are exclusively available to civil servants with approval from </tspan><tspan x="0" y="39.11">their department head and our surgical consultant. </tspan></text>
+  <line class="cls-6" x1="1.51" y1="246.21" x2="528.49" y2="246.21"/>
+  <text class="cls-1" transform="translate(14.4 262.23) scale(.58)"><tspan x="0" y="0">How much will the procedure cost?</tspan></text>
+  <text class="cls-3" transform="translate(14.4 274.37) scale(.58)"><tspan x="0" y="0">The procedures are free as it is for the benefit of the community. However,</tspan><tspan x="0" y="39.11">if you wish to have it reversed, there will be a cost associated. </tspan></text>
+  <line class="cls-6" x1="1.51" y1="303.43" x2="528.49" y2="303.43"/>
+  <text class="cls-1" transform="translate(14.4 319.44) scale(.58)"><tspan x="0" y="0">Are the procedures and recovery painful?</tspan></text>
+  <text class="cls-2" transform="translate(14.4 331.58) scale(.58)"><tspan class="cls-7"><tspan x="0" y="0">As with most surgical procedures, the affected area will be in pain for a </tspan></tspan><tspan class="cls-7"><tspan x="0" y="39.11">while, and recovery can be painful at times as it takes time to adjust to </tspan></tspan><tspan class="cls-7"><tspan x="0" y="78.22">your new body and capabilities.</tspan></tspan><tspan class="cls-7" x="0" y="117.32">Please refer to the </tspan><tspan class="cls-5" x="223.1" y="117.32">PROCEDURES</tspan><tspan class="cls-7" x="334.65" y="117.32" xml:space="preserve"> page for more information on recovery</tspan><tspan class="cls-7"><tspan x="0" y="156.43" xml:space="preserve">timelines.  </tspan></tspan></text>
+</svg>

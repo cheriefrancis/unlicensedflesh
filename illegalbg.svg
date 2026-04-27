@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 990">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke-width: 3px;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #ff1115;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-2, .cls-3 {
+        fill: #ff1115;
+      }
+    </style>
+  </defs>
+  <circle class="cls-3" cx="25" cy="495" r="10"/>
+  <g>
+    <polygon class="cls-3" points="601.02 60.35 572.37 60.35 540.48 20.35 569.03 20.35 601.02 60.35"/>
+    <polygon class="cls-3" points="633.36 60.35 604.71 60.35 572.82 20.35 601.37 20.35 633.36 60.35"/>
+    <polygon class="cls-3" points="665.7 60.35 637.05 60.35 605.16 20.35 633.72 20.35 665.7 60.35"/>
+    <polygon class="cls-3" points="698.04 60.35 669.39 60.35 637.5 20.35 666.06 20.35 698.04 60.35"/>
+    <polygon class="cls-3" points="720 60.35 701.73 60.35 669.84 20.35 688.13 20.35 720 60.35"/>
+    <polygon class="cls-3" points="568.68 60.35 550.41 60.35 518.52 20.35 536.81 20.35 568.68 60.35"/>
+    <polygon class="cls-3" points="20 20 521.76 20 529.38 30 20 30 20 20"/>
+    <rect class="cls-3" x="20" y="30" width="247.49" height="5"/>
+    <rect class="cls-3" x="20" y="35" width="140.09" height="5"/>
+    <circle class="cls-3" cx="475.82" cy="40.35" r="7.5"/>
+    <line class="cls-1" x1="35" y1="40.35" x2="468.32" y2="40.35"/>
+    <polygon class="cls-3" points="26.4 54.25 23.25 31.49 40.78 36.33 26.4 54.25"/>
+    <polygon class="cls-2" points="20 445.94 20 31.3 30 25 30 445.94 20 445.94"/>
+    <rect class="cls-3" x="30" y="191.66" width="5" height="183.68"/>
+    <line class="cls-1" x1="25" y1="445.94" x2="25" y2="481.23"/>
+  </g>
+  <g>
+    <polygon class="cls-3" points="601.34 929.65 572.69 929.65 540.8 969.65 569.36 969.65 601.34 929.65"/>
+    <polygon class="cls-3" points="633.68 929.65 605.03 929.65 573.14 969.65 601.7 969.65 633.68 929.65"/>
+    <polygon class="cls-3" points="666.02 929.65 637.37 929.65 605.48 969.65 634.04 969.65 666.02 929.65"/>
+    <polygon class="cls-3" points="698.37 929.65 669.72 929.65 637.83 969.65 666.38 969.65 698.37 929.65"/>
+    <polygon class="cls-3" points="720.32 929.65 702.06 929.65 670.17 969.65 688.45 969.65 720.32 929.65"/>
+    <polygon class="cls-3" points="569 929.65 550.73 929.65 518.84 969.65 537.13 969.65 569 929.65"/>
+    <polygon class="cls-3" points="20.32 970 522.08 970 529.7 960 20.32 960 20.32 970"/>
+    <rect class="cls-3" x="20.32" y="955" width="247.49" height="5"/>
+    <rect class="cls-3" x="20.32" y="950" width="140.09" height="5"/>
+    <circle class="cls-3" cx="476.15" cy="949.65" r="7.5"/>
+    <line class="cls-1" x1="35.32" y1="949.65" x2="468.65" y2="949.65"/>
+    <polygon class="cls-3" points="26.72 935.75 23.57 958.51 41.1 953.67 26.72 935.75"/>
+    <polygon class="cls-2" points="20.32 544.06 20.32 958.7 30.32 965 30.32 544.06 20.32 544.06"/>
+    <rect class="cls-3" x="30.32" y="614.66" width="5" height="183.68"/>
+    <line class="cls-1" x1="25.32" y1="544.06" x2="25.32" y2="508.77"/>
+  </g>
+  <g>
+    <polygon class="cls-3" points="839.3 60.35 867.95 60.35 899.84 20.35 871.29 20.35 839.3 60.35"/>
+    <polygon class="cls-3" points="806.96 60.35 835.61 60.35 867.5 20.35 838.95 20.35 806.96 60.35"/>
+    <polygon class="cls-3" points="774.62 60.35 803.27 60.35 835.16 20.35 806.61 20.35 774.62 60.35"/>
+    <polygon class="cls-3" points="742.28 60.35 770.93 60.35 802.82 20.35 774.27 20.35 742.28 60.35"/>
+    <polygon class="cls-3" points="720.32 60.35 738.59 60.35 770.48 20.35 752.19 20.35 720.32 60.35"/>
+    <polygon class="cls-3" points="871.65 60.35 889.91 60.35 921.8 20.35 903.51 20.35 871.65 60.35"/>
+    <polygon class="cls-3" points="1420.32 20 918.57 20 910.95 30 1420.32 30 1420.32 20"/>
+    <rect class="cls-3" x="1172.84" y="30" width="247.49" height="5" transform="translate(2593.16 65) rotate(180)"/>
+    <rect class="cls-3" x="1280.23" y="35" width="140.09" height="5" transform="translate(2700.56 75) rotate(180)"/>
+    <circle class="cls-3" cx="964.5" cy="40.35" r="7.5"/>
+    <line class="cls-1" x1="1405.32" y1="40.35" x2="972" y2="40.35"/>
+    <polygon class="cls-3" points="1413.92 54.25 1417.07 31.49 1399.55 36.33 1413.92 54.25"/>
+    <polygon class="cls-2" points="1420.32 445.94 1420.32 31.3 1410.32 25 1410.32 445.94 1420.32 445.94"/>
+    <rect class="cls-3" x="1405.32" y="191.66" width="5" height="183.68" transform="translate(2815.65 567) rotate(180)"/>
+    <line class="cls-1" x1="1415.32" y1="445.94" x2="1415.32" y2="481.23"/>
+  </g>
+  <g>
+    <polygon class="cls-3" points="838.98 929.65 867.63 929.65 899.52 969.65 870.97 969.65 838.98 929.65"/>
+    <polygon class="cls-3" points="806.64 929.65 835.29 929.65 867.18 969.65 838.63 969.65 806.64 929.65"/>
+    <polygon class="cls-3" points="774.3 929.65 802.95 929.65 834.84 969.65 806.28 969.65 774.3 929.65"/>
+    <polygon class="cls-3" points="741.96 929.65 770.61 929.65 802.5 969.65 773.94 969.65 741.96 929.65"/>
+    <polygon class="cls-3" points="720 929.65 738.27 929.65 770.16 969.65 751.87 969.65 720 929.65"/>
+    <polygon class="cls-3" points="871.32 929.65 889.59 929.65 921.48 969.65 903.19 969.65 871.32 929.65"/>
+    <polygon class="cls-3" points="1420 970 918.24 970 910.62 960 1420 960 1420 970"/>
+    <rect class="cls-3" x="1172.51" y="955" width="247.49" height="5" transform="translate(2592.51 1915) rotate(180)"/>
+    <rect class="cls-3" x="1279.91" y="950" width="140.09" height="5" transform="translate(2699.91 1905) rotate(180)"/>
+    <circle class="cls-3" cx="964.18" cy="949.65" r="7.5"/>
+    <line class="cls-1" x1="1405" y1="949.65" x2="971.68" y2="949.65"/>
+    <polygon class="cls-3" points="1413.6 935.75 1416.75 958.51 1399.22 953.67 1413.6 935.75"/>
+    <polygon class="cls-2" points="1420 544.06 1420 958.7 1410 965 1410 544.06 1420 544.06"/>
+    <rect class="cls-3" x="1405" y="614.66" width="5" height="183.68" transform="translate(2815 1413) rotate(180)"/>
+    <line class="cls-1" x1="1415" y1="544.06" x2="1415" y2="508.77"/>
+  </g>
+</svg>

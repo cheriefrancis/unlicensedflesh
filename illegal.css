@@ -1,0 +1,133 @@
+@font-face {
+    font-family: 'HackedFont';
+    src: url('Hacked-KerX.ttf')
+}
+
+@font-face {
+    font-family: 'NeoFont';
+    src: url('NeoGlitchTrialRegular.ttf')
+}
+
+.illegal-home {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.illegal-title {
+    color: white;
+    font-family: 'HackedFont';
+    font-size: 150px;
+    text-align: center;
+    text-shadow: 3px 3px 3px red;  
+    margin: 0;
+}
+
+.illegal-list {
+    color: white;
+    text-align: center;
+    font-family: 'NeoFont';
+    font-size: 40px;
+    list-style: none;
+}
+
+.illegal-btn {
+    border: 3px solid red;
+    box-shadow: 0 0 10px red;
+    color: white;
+    padding: 20px 40px;
+    font-family: 'NeoFont';
+    text-decoration: none; /*removes line highlighting text*/
+    font-size: 30px;
+
+}
+
+.illegal-btn:hover {
+    background: red;
+}
+
+.illegal-procedure-slide {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.illegal-nav-left, .illegal-nav-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#illegalprocedures .arrow {
+    color: red;
+    text-shadow: 0 0 10px red;
+}
+
+.illegal-nav-left img, .illegal-nav-right img {
+    width: 300px;  
+}
+
+.booking-box {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    color: white;
+    font-family: 'Orbitron';
+    font-size: 25px;
+    text-align: center;
+    background: #190101;
+}
+
+#illegalbooking {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height:100%;
+    width:100%;
+
+}
+
+.booking-box h2 {
+    color: red;
+    font-family: 'HackedFont';
+    font-size: 50px;
+}
+
+#illegalconfirmation {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    gap: 30px;
+    color: white;
+    font-family: 'Orbitron';
+    font-size: 30px;
+    text-align: center;
+    padding-top: 250px;
+}
+
+.container {
+    transition: background-image 2s ease;
+}
+
+body {
+    transition: background 2s ease;
+}
+
+#illegalsite {
+    animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}

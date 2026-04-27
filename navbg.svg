@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 280">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #16f6f2;
+      }
+
+      .cls-1, .cls-2 {
+        stroke: #16f6f2;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+
+      .cls-2 {
+        fill: none;
+      }
+    </style>
+  </defs>
+  <line class="cls-2" x1="22.1" y1="107.27" x2="144.42" y2="31.75"/>
+  <g>
+    <line class="cls-2" x1="368.67" y1="264.46" x2="480.93" y2="264.46"/>
+    <line class="cls-2" x1="480.27" y1="265.2" x2="480.27" y2="152.94"/>
+  </g>
+  <g>
+    <line class="cls-2" x1="141.35" y1="24.31" x2="250.11" y2="24.31"/>
+    <line class="cls-2" x1="15.38" y1="135.83" x2="15.38" y2="101.28"/>
+    <line class="cls-2" x1="15.02" y1="101.89" x2="141.75" y2="24.21"/>
+  </g>
+  <circle class="cls-2" cx="470.06" cy="31.75" r="29.94"/>
+  <circle class="cls-2" cx="22.45" cy="255.74" r="22.45"/>
+  <g>
+    <circle class="cls-1" cx="458.15" cy="246.13" r="3.74"/>
+    <circle class="cls-1" cx="441.48" cy="246.13" r="3.74"/>
+    <circle class="cls-1" cx="424.8" cy="246.13" r="3.74"/>
+    <circle class="cls-1" cx="408.12" cy="246.13" r="3.74"/>
+    <circle class="cls-1" cx="391.44" cy="246.13" r="3.74"/>
+    <circle class="cls-1" cx="374.76" cy="246.13" r="3.74"/>
+  </g>
+  <g>
+    <circle class="cls-1" cx="125.01" cy="57.77" r="3.74"/>
+    <circle class="cls-1" cx="110.76" cy="66.43" r="3.74"/>
+    <circle class="cls-1" cx="96.51" cy="75.1" r="3.74"/>
+    <circle class="cls-1" cx="82.26" cy="83.76" r="3.74"/>
+    <circle class="cls-1" cx="68.01" cy="92.43" r="3.74"/>
+    <circle class="cls-1" cx="53.75" cy="101.09" r="3.74"/>
+  </g>
+  <line class="cls-2" x1="22.45" y1="106.65" x2="22.45" y2="233.28"/>
+  <path class="cls-2" d="M44.9,255.74h425.16H44.9Z"/>
+  <line class="cls-2" x1="470.06" y1="256.47" x2="470.06" y2="61.68"/>
+  <line class="cls-2" x1="144.02" y1="31.89" x2="440.13" y2="31.89"/>
+</svg>

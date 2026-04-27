@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>[UN]LICENSED FLESH</title>
+        <link rel="stylesheet" href="landing.css" type="text/css">
+        <link rel="stylesheet" href="legal.css" type="text/css">
+        <link rel="stylesheet" href="illegal.css" type="text/css">
+        <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet"> 
+    </head>
+
+    <body>
+        <div class="wrapper">
+            <div class="container">
+                <div class="inner">
+                    
+                    <div id="landing">
+                        <h1 class="landing-welcome">Welcome to the<br>NBSI Medical System Interface</h1>
+
+                        <!-- START OF THE CODE ENTRY BOX-->
+                        <div class="code-box">
+                            <img src="codeentrybg.svg"  class="glow">
+
+                            <div class="code-box-content">
+                                <span style="font-size:32px; font-family: 'Orbitron';" class="text-glow">ENTER YOUR UNIQUE CODE</span>
+                                <p style="font-size:18px;">
+                                    Enter the code given to you during your consultation with your department head and our lead advisor.
+                                    <br><br>If you haven't scheduled a consultation, you need to speak to your department head to see if our procedures are right for you. 
+                                    <br><br>Bookings can only be made with a verified code.
+                                </p>
+                                <div class="code-input">
+                                    <input type="text" id="codeInput" placeholder="_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _"/>
+                                </div>
+                            </div> <!-- END OF CODE BOX CONTENT-->
+                        </div> <!-- END OF CODE BOX-->
+                    </div>
+
+                    <div id="legalsite" style="display:none; height:100%">
+                        <div style="display: flex; height:100%">
+                            <!-- MAKING SIDE NAV BAR -->
+                            <div class="sidenav">
+                                <a href="#" class="nav-button" onclick="openPage('home')">
+                                    <img src="portalbg.svg" style="width:250px; transform: scaleY(-1);" class="centre glow">
+                                    <span style="font-size:40px" class="text-glow">NBSI</span>
+                                </a>
+
+                                <a href="#" class="nav-button" onclick="openPage('home')">
+                                    <img src="navbg.svg" style="width:255px;" class="centre glow">
+                                    <span class="text-glow">HOME</span>
+                                </a>
+
+                                <a href="#" class="nav-button" onclick="openPage('procedures')">
+                                    <img src="navbg.svg" style="width:255px;" class="centre glow">
+                                    <span class="text-glow">PROCEDURES</span>
+                                </a>
+                    
+                                <a href="#" class="nav-button" onclick="openPage('facility')">
+                                    <img src="navbg.svg" style="width:255px;" class="centre glow">
+                                    <span class="text-glow">FACILITY</span>
+                                </a>    
+                        
+                                <a href="#" class="nav-button" onclick="openPage('portal')">
+                                    <img src="portalbg.svg"  style="width:250px;" class="centre glow">
+                                    <span class="text-glow">PATIENT<br>PORTAL</span>
+                                </a>           
+                            </div>
+                            <!-- END OF SIDE NAV BAR-->
+
+                            <!-- START OF HOME PAGE-->
+                            <div id="home" class="page">
+                                <!-- top two content boxes -->
+                                <div class="home-boxes">
+                                    <div class="info-box">
+                                        <img src="infoboxnew.svg" class="glow">
+                                        <div class="info-box-content">
+                                            <h2><strong>National Bio-Surgical Institute (NBSI)</strong></h2>
+                                            <h3><strong>Government-Approved Biological Modifications</strong></h3>
+                                            <p style="font-size: 18px;">
+                                                The UK's <strong>ONLY</strong> government-approved surgical institute for human-animal biological modifications. 
+                                                <br><br>These procedures have been meticulously tested and perfected over the course of 8 years before receiving the official government stamp of approval and the NBSI has been established for and performing these modifications for 4 years.
+                                                <br><br><strong><em>These procedures are only for public service workers within the emergency sector who have received approval from their head of department.</em></strong>
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <div class="info-box">
+                                        <img src="newmodcard.svg" class="glow">
+                                        <div class="info-box-content">
+                                            <h2>Modifications Available</h2>
+                                            <p style="font-size: 18px;">
+                                                The NBSI is currently approved to perform two (2) procedures. With revolutionary advancements in surgical research and technology, the results are seamless and still allow individuals to live normal, healthy lives with increased abilities to save more civilian lives.
+                                            </p>
+                                            <!-- bottom two image cards -->
+                                            <div class="home-cards">
+                                                <a href="#" onclick="openPage('procedures')" class="card-box">
+                                                    <img src="newprocedures-17.png">
+                                                </a>
+
+                                                <a href="#" onclick="openProcedureSlide2('procedures')" style="margin-left:auto" class="card-box">
+                                                    <img src="newprocedures-18.png">
+                                                </a>
+                                            </div> 
+                                        </div> 
+                                    </div>
+                                </div>
+                            </div>
+                            <!--END OF HOME PAGE-->
+                                
+                            <!-- START OF PROCEDURES PAGE -->
+                            <div id="procedures" class="page">
+                                <div class="procedure-slide" id="slide1">
+                                    
+                                    <div class="procedure-left">
+                                        <div class="model-wrapper">
+                                            <div class="arrow arrow-left" onclick="nextSlide(-1)">&#9664;</div>
+                                            <img src="modelwet.png" style="width: 550px;">
+                                            <div class="arrow arrow-right" onclick="nextSlide(1)">&#9654;</div>
+                                        </div>
+                                    </div>
+
+                                    <div class="procedure-right">
+                                        <div class="info-panel">
+                                            <img src="newcardswet-22.png">
+                                        </div>
+
+                                        <div class="info-panel">
+                                            <img src="newcardswet-23.png">
+                                        </div>
+
+                                        <div class="info-panel">
+                                            <img src="newcardswet-24.png">
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                                <div class="procedure-slide" id="slide2" style="display:none">
+                                    <div class="procedure-left">
+                                        <div class="model-wrapper">
+                                            <div class="arrow arrow-left" onclick="nextSlide(-1)">&#9664;</div>
+                                            <img src="allmods-42.png" style="width:550px">
+                                            <div class="arrow arrow-right" onclick="nextSlide(1)">&#9654;</div>
+                                        </div>
+                                    </div>
+
+                                    <div class="procedure-right">
+                                        <div class="info-panel">
+                                            <img src="newcardhead-39.png">
+                                        </div>
+                                        <div class="info-panel">
+                                            <img src="newcardhead-40.png">
+                                        </div>
+                                        <div class="info-panel">
+                                            <img src="newcardswet-24.png">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- END OF PROCEDURES PAGE -->
+
+                            <!-- START OF FACILITY PAGE -->
+                            <div id="facility" class="page">
+                                <div class="facility-box">
+                                    
+                                    <div class="facility-left">
+                                        <div class="info-panel">
+                                            <img src="facility.svg">
+                                        </div>
+
+                                        <div class="info-panel">
+                                            <img src="faqs2.png">
+                                        </div>
+                                    </div>
+
+                                    <div class="facility-right">
+                                        <div class="info-panel">
+                                            <img src="location2.png">
+                                        </div>
+
+                                        <div class="info-panel">
+                                            <img src="about.png">
+                                        </div>
+
+                                        <div class="info-panel">
+                                            <img src="sourcing2.png">
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <!-- END OF FACILITY PAGE --> 
+
+                            <!-- START OF PATIENT PORTAL -->
+                            <div id="portal" class="page">
+                                
+                                <div class="portal-box">
+                                    
+                                    <div class="portal-left">
+                                        <div class="info-panel">
+                                            <img src="patientid.png">
+                                        </div>
+                                    </div>
+
+                                    <div class="portal-right">
+                                        <div class="info-panel">
+                                            <img src="vitals-35.png">
+                                        </div>
+
+                                        <div class="info-panel">
+                                            <img src="vitals-34.png">
+                                        </div>
+
+                                        <div class="info-panel">
+                                            <img src="vitals-33.png">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- END OF PATIENT PORTAL -->
+                        </div>
+                    </div> 
+                    <!-- END OF LEGAL SITE -->
+
+                    <!-- START OF ILLEGAL SITE -->
+                    <div id="illegalsite" style="display:none; height:100%">
+                        
+                        <!-- START OF ILLEGAL HOME -->
+                        <div id="illegalhome" class="illegal-home" style="display:none">
+                            <h1 class="illegal-title">BOOK AT YOUR<br>OWN RISK</h1>
+                            <ul class="illegal-list">
+                                <li>CASH ONLY</li>
+                                <li>NO REFUNDS</li>
+                                <li>NO GUARANTEES</li>
+                            </ul>
+                            <a href="#" onclick="showIllegalProcedures()" class="illegal-btn">VIEW PROCEDURES</a>
+                        </div>
+                        <!-- END OF ILLEGAL HOME -->
+
+                        <!-- START OF ILLEGAL PROCEDURES -->
+                        <div id="illegalprocedures" class="page" style="height:100%; display:none">
+                            <div class="illegal-procedure-slide" id="illegalslide1">
+                                <div class="model-wrapper">
+                                    <div class="illegal-nav-left">
+                                        <img src="illegalnavs-38.png">  
+                                        <div class="arrow" onclick="nextIllegalSlide(-1)">&#9664;</div>
+                                    </div>
+                                    <img src="allmods-41.png" style="width:550px">
+                                    <div class="illegal-nav-right">
+                                        <div class="arrow" onclick="nextIllegalSlide(1)">&#9654;</div>
+                                        <a href="#" onclick="openPage('illegalbooking')">
+                                            <img src="illegalnavs-45.png"> 
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- SLIDE 2-->
+                            <div class="illegal-procedure-slide" id="illegalslide2">
+                                <div class="model-wrapper">
+                                    <div class="illegal-nav-left">
+                                        <img src="illegalnavs-44.png">  
+                                        <div class="arrow" onclick="nextIllegalSlide(-1)">&#9664;</div>
+                                    </div>
+                                    <img src="allmods-43.png" style="width:550px;">
+                                    <div class="illegal-nav-right">
+                                        <div class="arrow" onclick="nextIllegalSlide(1)">&#9654;</div>
+                                        <a href="#" onclick="openPage('illegalbooking2')">
+                                            <img src="illegalnavs-45.png"> 
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>                            
+                        </div>
+                        <!-- END OF ILLEGAL PROCEDURES -->
+
+                        <!-- START OF ILLEGAL BOOKING -->
+                         <div id="illegalbooking" class="page" style="height:100%">
+                            <div class="booking-box">
+                                    <h2>MOD SCHEDULING</h2>
+                                    <p>PROCEDURE: WET TERRAIN TRAVERSAL</p>
+                                    <p>COST: £1,000</p>
+                                    <p class="cash-only">CASH ONLY</p>
+                                    <h2>AVAILABLE DATES</h2>
+                                    <p>ALL PROCEDURES ARE AT 1AM ON THE SELECTED DAY</p>
+                                    <p>April 30th</p>
+                                    <a href="#" onclick="openPage('illegalconfirmation')" class="illegal-btn">CONFIRM</a>
+                            </div>
+                        </div>
+                        <!-- END OF ILLEGAL BOOKING -->
+
+                        <!-- START OF ILLEGAL BOOKING -->
+                         <div id="illegalbooking2" class="page" style="height:100%">
+                            <div class="booking-box">
+                                    <h2>MOD SCHEDULING</h2>
+                                    <p>PROCEDURE: LONG-VISION ENHANCEMENT</p>
+                                    <p>COST: £10,000</p>
+                                    <p class="cash-only">CASH ONLY</p>
+                                    <h2>AVAILABLE DATES</h2>
+                                    <p>April 30th</p>
+                                    <p>ALL PROCEDURES ARE AT 1AM ON THE SELECTED DAY</p>
+                                    <a href="#" onclick="openPage('illegalconfirmation')" class="illegal-btn">CONFIRM</a>
+                            </div>
+                        </div>
+                        <!-- END OF ILLEGAL BOOKING -->
+                         
+                        <!-- START OF ILLEGAL CONFIRMATION -->
+                            <div id="illegalconfirmation" class="page" style="height:100%">
+                                <h1 class="illegal-title">MOD CONFIRMED</h1>
+                                <p>DATE: APRIL 30TH AT 1AM</p>
+                                <p>LOCATION: YOU KNOW WHERE</p>
+                                <p>THIS PAGE WILL BE INACCESSIBLE IN 2 MINUTES</p>
+                            </div>
+                        <!-- END OF ILLEGAL CONFIRMATION -->
+
+                    </div>
+                    <!-- END OF ILLEGAL SITE -->
+                    
+                </div>
+            </div>
+        </div>
+
+        <script>
+            function openPage(pageName) {
+                var i;
+                var x = document.getElementsByClassName("page");
+                for (i = 0; i < x.length; i++) {
+                    x[i].style.display = "none";  
+                }
+                document.getElementById(pageName).style.display = "block"; 
+
+                if (pageName.startsWith("illegal")) {
+                    document.getElementById('illegalsite').style.display = 'block';
+                } else {
+                    document.getElementById('legalsite').style.display = 'block';
+                }
+            }
+
+            function openProcedureSlide2() {
+                openPage('procedures');
+                document.getElementById('slide1').style.display = 'none';
+                document.getElementById('slide2').style.display = 'flex';
+                currentSlide = 2;
+            }
+
+            function showIllegalProcedures() {
+                document.getElementById('illegalhome').style.display = 'none';
+                document.getElementById('illegalprocedures').style.display = 'block';
+            }
+
+            function scaleContainer() {
+                const scaleX = window.innerWidth / 1440;
+                const scaleY = window.innerHeight / 990;
+                const scale = Math.min(scaleX, scaleY);
+                document.documentElement.style.setProperty('--scale', scale);
+            }
+
+            function checkCode() {
+                const code = document.getElementById('codeInput').value;
+
+                if (code === "LEGAL") {
+                    document.getElementById('landing').style.display = 'none';
+                    document.getElementById('legalsite').style.display = 'block';
+                    openPage('home');
+                } else if (code === "ILLEGAL") {
+                    document.getElementById('landing').style.display = 'none';
+                    document.getElementById('illegalsite').style.display = 'block';
+                    document.querySelector('.container').style.backgroundImage = "url('illegalbg2.svg')";
+                    document.body.style.background = "#190101";
+                    document.getElementById('illegalhome').style.display = 'flex';
+                } else {
+                    alert("INVALID CODE");
+                }
+            }
+
+            let currentSlide = 1;
+            function nextSlide(direction) {
+                document.getElementById('slide' + currentSlide).style.display = 'none';
+                currentSlide += direction;
+                if (currentSlide < 1) currentSlide = 1;
+                if (currentSlide > 2) currentSlide = 2;
+                document.getElementById('slide' + currentSlide).style.display = 'flex';
+            }
+
+            let illegalcurrentSlide = 1;
+            function nextIllegalSlide(direction) {
+                document.getElementById('illegalslide' + illegalcurrentSlide).style.display = 'none';
+                illegalcurrentSlide += direction;
+                if (illegalcurrentSlide < 1) illegalcurrentSlide = 1;
+                if (illegalcurrentSlide > 2) illegalcurrentSlide = 2;
+                document.getElementById('illegalslide' + illegalcurrentSlide).style.display = 'flex';
+            }
+
+            scaleContainer();
+            window.addEventListener('resize', scaleContainer);
+
+            document.getElementById('codeInput').addEventListener('keydown', function(event) {
+                if (event.key === 'Enter') {
+                    checkCode();
+                }
+            });
+        </script>
+    </body>
+</html>

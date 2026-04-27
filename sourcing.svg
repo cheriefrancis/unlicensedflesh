@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 530 240">
+  <defs>
+    <style>
+      .cls-1 {
+        font-size: 19px;
+        letter-spacing: -.01em;
+      }
+
+      .cls-1, .cls-2 {
+        fill: #16f6f2;
+        font-family: CourierNewPS-BoldMT, 'Courier New';
+        font-weight: 700;
+      }
+
+      .cls-3 {
+        fill: none;
+        stroke: #16f6f2;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+
+      .cls-2 {
+        filter: url(#drop-shadow-3);
+        font-size: 40px;
+        letter-spacing: -.01em;
+      }
+    </style>
+    <filter id="drop-shadow-3" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="0"/>
+      <feGaussianBlur result="blur" stdDeviation="5"/>
+      <feFlood flood-color="#fff" flood-opacity="1"/>
+      <feComposite in2="blur" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g>
+    <line class="cls-3" x1="1.51" y1="23.39" x2="1.51" y2="120"/>
+    <line class="cls-3" x1="27.27" y1="1.6" x2="265" y2="1.6"/>
+    <line class="cls-3" x1="1" y1="24.54" x2="28.26" y2="1.24"/>
+  </g>
+  <g>
+    <line class="cls-3" x1="1.51" y1="216.61" x2="1.51" y2="120"/>
+    <line class="cls-3" x1="27.27" y1="238.4" x2="265" y2="238.4"/>
+    <line class="cls-3" x1="1" y1="215.46" x2="28.26" y2="238.76"/>
+  </g>
+  <g>
+    <line class="cls-3" x1="528.49" y1="23.39" x2="528.49" y2="120"/>
+    <line class="cls-3" x1="502.73" y1="1.6" x2="265" y2="1.6"/>
+    <line class="cls-3" x1="529" y1="24.54" x2="501.74" y2="1.24"/>
+  </g>
+  <g>
+    <line class="cls-3" x1="528.49" y1="216.61" x2="528.49" y2="120"/>
+    <line class="cls-3" x1="502.73" y1="238.4" x2="265" y2="238.4"/>
+    <line class="cls-3" x1="529" y1="215.46" x2="501.74" y2="238.76"/>
+  </g>
+  <line class="cls-3" x1="1.51" y1="79.5" x2="528.49" y2="79.5"/>
+  <text class="cls-2" transform="translate(107.38 52.32) scale(.58)"><tspan x="0" y="0">ETHICAL ANIMAL SOURCING</tspan></text>
+  <text class="cls-1" transform="translate(30.81 101.78) scale(.58)"><tspan x="0" y="0" xml:space="preserve"> No harm has been brought to the animals that are used to perform these </tspan><tspan x="-11.15" y="39.11">procedures. All animals are sourced ethically from animal sanctuaries and </tspan><tspan x="11.16" y="78.22">were not killed for the purpose of the surgeries. They either died of </tspan><tspan x="-22.31" y="117.32">natural causes or an injury inflicted onto them in the wild before arriving </tspan><tspan x="-27.89" y="156.43">at the sanctuary. Shortly after passing, their organs are harvested and sent </tspan><tspan x="150.59" y="195.54">to the NBSI to be repurposed and save lives. </tspan></text>
+</svg>

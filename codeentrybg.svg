@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 350">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #16f6f2;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g>
+    <line class="cls-1" x1="1.48" y1="27.3" x2="1.48" y2="175"/>
+    <line class="cls-1" x1="28.9" y1="1.41" x2="529.48" y2="1.41"/>
+    <line class="cls-1" x1="1" y1="28.41" x2="29.93" y2="1"/>
+  </g>
+  <g>
+    <line class="cls-1" x1="1.47" y1="322.7" x2="1.47" y2="175"/>
+    <line class="cls-1" x1="28.89" y1="348.59" x2="529.47" y2="348.59"/>
+    <line class="cls-1" x1=".99" y1="321.59" x2="29.92" y2="349"/>
+  </g>
+  <g>
+    <line class="cls-1" x1="1057.47" y1="27.3" x2="1057.47" y2="175"/>
+    <line class="cls-1" x1="1030.05" y1="1.41" x2="529.47" y2="1.41"/>
+    <line class="cls-1" x1="1057.95" y1="28.41" x2="1029.03" y2="1"/>
+  </g>
+  <g>
+    <line class="cls-1" x1="1057.48" y1="322.7" x2="1057.48" y2="175"/>
+    <line class="cls-1" x1="1030.06" y1="348.59" x2="529.48" y2="348.59"/>
+    <line class="cls-1" x1="1057.96" y1="321.59" x2="1029.04" y2="349"/>
+  </g>
+</svg>

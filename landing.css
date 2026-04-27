@@ -1,0 +1,63 @@
+/* CSS FOR THE LANDING PAGE */
+#landing {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    gap: 40px;  
+}
+
+.landing-welcome {
+    text-align: center;
+}
+
+.landing-enter {
+    text-align: center;
+}
+
+.code-box {
+    position: relative;
+    width: 1000px;    
+    height: 400px;   
+}
+
+.code-box img {
+    width: 100%;
+    height: 100%;
+}
+
+.code-box-content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 40px 40px;
+    box-sizing: border-box;
+    color: #16F6F2;
+    text-align: center;
+}
+
+#codeInput {
+    background: transparent;
+    border: 1px solid #16F6F2;
+    color: #16F6F2;
+    font-family: 'Orbitron';
+    padding: 10px 20px;
+    font-size: 18px;
+    width: 400px;
+    box-shadow: 0 0 5px #16F6F2;  
+    outline: none;
+}
+
+#codeInput::placeholder {
+    color: #16F6F2;
+    opacity: 0.5;
+}
